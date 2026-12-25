@@ -2,7 +2,7 @@
 
 Stand-alone HTML games and web apps, published with GitHub Pages.
 
-Live site: https://koppdeveloper-lab.github.io/games/
+Live site: https://koppdeveloper-lab.github.io/kopp-developer-games/
 
 ## Adding a game
 
